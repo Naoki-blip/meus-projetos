@@ -1,0 +1,483 @@
+
+body {
+  background-image: url(https://wallpaperaccess.com/full/18957.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: rgb(0, 0, 0);
+  height: auto;
+}
+header { 
+  text-align: center;
+  font-family: 'Arial Black', Gadget, sans-serif;
+  background-color: rgb(30, 30, 30);
+  height: auto;
+  width: auto;
+  align-self: auto;
+}
+.Pagina_web {
+
+  margin: auto;
+  width: 80%;
+  padding: 10px;
+  background-color: rgba(255, 248, 248, 0.8);
+  border-radius: 0px;
+  text-align: center;
+} 
+.container_pokemons {
+  display: flex;
+justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.container_Squirtle {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px;
+  background-color: rgba(2, 68, 139, 0.95);
+  width: 200px;
+
+}
+
+.Squirtle {
+    width: 200px;
+    height: 200px;
+    position: relative;
+  }
+
+.container_Charmander {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgba(255, 69, 0, 0.95);
+  width: 200px;
+  }
+
+.Charmander {
+    width: 200px;
+    height: 200px;
+    position:relative
+  }
+
+.container_Bulbasaur {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgba(34, 139, 34, 0.95);
+    width: 200px;
+  }
+
+.Bulbasaur {
+    width: 200px;
+    height: 200px;
+    position: relative;
+  }
+
+.container_Pokedex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+.Pokedex {
+    width: 100px;
+    height: 100px;
+  }
+
+.tituloIndex {
+  margin: auto;
+  text-align: center;
+}
+
+.Pagina_index {
+  margin: auto;
+  width: 60%;
+  padding: 10px;
+  background-color: rgba(255, 248, 248, 0.8);
+  border-radius: 0px;
+  text-align: center;
+}
+
+  .atalhos { 
+    display: grid;
+    grid-template-columns: center;
+    background-color: rgba(108, 108, 108, 0.8);
+    justify-content: center;
+    margin: auto;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Arial Black', Gadget, sans-serif;}  
+
+    .container_gen2 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+
+    .container_Chikorita {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(34, 139, 34, 0.95);
+      width: 200px;
+    }
+
+    .Chikorita {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+ 
+    .container_Cyndaquil {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(255, 69, 0, 0.95);
+      width: 200px;
+    }
+
+    .Cyndaquil {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+
+    .container_Totodile {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(2, 68, 139, 0.95);
+      width: 200px;
+    }
+
+    .Totodile {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    } 
+    
+    .container_gen3 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    } 
+    
+    .container_Mudkip {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(2, 68, 139, 0.95);
+      width: 200px;
+    }
+
+    .Mudkip {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+
+    .container_Torchic {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(255, 69, 0, 0.95);
+      width: 200px;
+    } 
+
+    .Torchic {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    } 
+
+    .container_Treecko {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(34, 139, 34, 0.95);
+      width: 200px;
+    }
+
+    .Treecko {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+
+    .container_gen4 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+     .container_Piplup {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(2, 68, 139, 0.95);
+      width: 200px;
+    }
+    .Piplup {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    
+    .container_Chimchar {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(255, 69, 0, 0.95);
+      width: 200px;
+    }
+    .Chimchar {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+   .container_Turtwig {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(34, 139, 34, 0.95);
+      width: 200px;
+    }
+    .Turtwig {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+
+    .container_gen5 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+     .container_Oshawott {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(2, 68, 139, 0.95);
+      width: 200px;
+    }
+    .Oshawott {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Tepig {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(255, 69, 0, 0.95);
+      width: 200px;
+    }
+    .Tepig {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Snivy {
+        display: inline-block;
+        margin: 10px;
+        padding: 10px;
+        background-color: rgba(34, 139, 34, 0.95);
+        width: 200px;
+      }
+    .Snivy {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+
+    .container_gen6 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+     .container_Froakie {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(2, 68, 139, 0.95);
+      width: 200px;
+    } 
+    .Froakie {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Fennekin {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(255, 69, 0, 0.95);
+      width: 200px;
+    }
+    .Fennekin {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Chespin {
+        display: inline-block;
+        margin: 10px;
+        padding: 10px;
+        background-color: rgba(34, 139, 34, 0.95);
+        width: 200px;
+      }
+    .Chespin {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+
+    .container_gen7 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+     .container_Popplio {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(2, 68, 139, 0.95);
+      width: 200px;
+    }
+    .Popplio {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Litten {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(255, 69, 0, 0.95);
+      width: 200px;
+    }
+    .Litten {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Rowlet {
+        display: inline-block;
+        margin: 10px;
+        padding: 10px;
+        background-color: rgba(34, 139, 34, 0.95);
+        width: 200px;
+      }
+    .Rowlet {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+    .container_gen8 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+     .container_Sobble {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(2, 68, 139, 0.95);
+      width: 200px;
+    }
+    .Sobble {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Grookey {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(34, 139, 34, 0.95);
+      width: 200px;
+    }
+    .Grookey {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Scorbunny {
+        display: inline-block;
+        margin: 10px;
+        padding: 10px;
+        background-color: rgba(255, 69, 0, 0.95);
+        width: 200px;
+      }
+    .Scorbunny {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+
+    .container_gen9 {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+     .container_Sprigatito {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(34, 139, 34, 0.95);
+      width: 200px;
+    }
+    .Sprigatito {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Fuecoco {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      background-color: rgba(255, 69, 0, 0.95);
+      width: 200px;
+    }
+    .Fuecoco {
+      width: 200px;
+      height: 200px;
+      position: relative;  
+    }
+    .container_Quaxly {
+        display: inline-block;
+        margin: 10px;
+        padding: 10px;
+        background-color: rgba(2, 68, 139, 0.95);
+        width: 200px;
+      }
+    .Quaxly {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+    .login-link{
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 25px;
+    }
+    .rodapé {
+      text-align: center;
+      background-color: rgba(30, 30, 30, 0.8);
+      padding: 10px;
+      margin-top: 20px;
+    }
+    .mecanismos {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+    <head>
+        <title>Login</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="Titulo_pagina">
+            <h1>Pokedex Professor Carvalho <img src=https://www.pngmart.com/files/23/Pokedex-PNG-Photos.png alt="Pokedex" width="1" height="1" class="Pokedex"><div class="login-link"><a href="formulário.html">Login</a></div></h1>
+        </header>
+        <div class="Pagina_web">
+                <div>
+                    <script>
+                        function validateForm() {
+                            var username = document.getElementById("Nome de usuário").value;
+                            var password = document.getElementById("Senha").value;
+                            if (username === "" || password === "") {
+                                alert("Por favor, preencha todos os campos.");
+                                return false;
+                            }
+                            return true;
+                        }
+                    </script>
+                        <form onsubmit="return validateForm()">
+                                <h1>Login</h1>
+                                <label for="Nome de usuário">Nome de usuário:</label><br>
+                                <input type="text" id="Nome de usuário" name="Nome de usuário"><br><br>
+                                <label for="Senha">Senha:</label><br>
+                                <input type="password" id="Senha" name="Senha"><br><br>
+                                <button type="submit">Confirmar</button>
+                        </form>
+                </div>
+                  <div class="mecanismos">
+                <a href="index.html">Voltar</a>
+            </div>
+            <div class="outros">
+               <h2><a href="Cadastro.html">Cadastro</a></h2>
+               <br><br> <a href="contate-nos.html">contate-nos</a>
+            </div>
+        </div>
+    </body>
+</html>
